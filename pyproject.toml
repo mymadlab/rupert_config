@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rupert-config"
+version = "0.1.0"
+description = "JSON configuration loader for Rupert services"
+requires-python = ">=3.10"
+dependencies = ["beartype"]
+
+[project.optional-dependencies]
+test = ["behave"]
+
+[tool.setuptools]
+packages = ["rupert_config"]
